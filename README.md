@@ -15,3 +15,5 @@ cc main.c -o hello
 
 - [x] Create a private repository
 - [ ] Track the greeting change in #2
+
+For contribution steps, see [CONTRIBUTING.md](CONTRIBUTING.md).
