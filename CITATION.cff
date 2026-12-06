@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Hello World"
+authors:
+  - family-names: Doumnaji
+    given-names: Kenza
+version: 1.0.0
